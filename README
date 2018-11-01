@@ -1,11 +1,29 @@
 master:
-	default.xml                --> touch release 2018 development branch
-    legacy_windows.xml         --> older windows project arrangement
-    r_2018_android_ios.xml     --> release branch for initial android/ios release
-    r_2018_winrt.xml           --> release branch for initial winrt release
+
+    default.xml                --> obsolete default (krabat)
+
+    legacy_windows.xml         --> older windows project arrangement (krabat)
+
+    r_2018_android_ios.xml     --> release branch for 2018 initial android/ios release
+
+    r_2018_winrt.xml           --> release branch for 2018 initial winrt release (krabat)
+
+    emscripten.xml             --> development for the emscripten port (krabat)
 
 2018_english:
-    android_studio.xml         --> integrated Android Studio workspace for 2018 touch release  
-    legacy_windows.xml         --> older windows project arrangement
-    windows_vs2017.xml         --> integrated Visual Studio 2017 workspace for 2018 touch release  
-    xcode.xml                  --> integrated XCode workspace for 2018 touch release  
+
+    android_studio.xml         --> integrated Android Studio workspace for english update release (krabat)
+
+    legacy_windows.xml         --> older windows project arrangement (krabat)
+
+    windows_vs2017.xml         --> integrated Visual Studio 2017 workspace for english update release (krabat)
+
+    xcode.xml                  --> integrated XCode workspace for english update release (krabat)
+
+amulets:
+
+    android_studio.xml         --> android development (amulets)
+
+    windows_vs2017.xml         --> windows development (amulets)
+
+    xcode.xml                  --> ios development (amulets)
