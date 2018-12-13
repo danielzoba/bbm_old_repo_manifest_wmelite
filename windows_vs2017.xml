@@ -22,6 +22,8 @@
   
   <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="devel_winrt" />
   
+  <project path="wmelite-rapaki-edition/src/winrt" name="hcdaniel/wmelite_rapaki_winrt.git" revision="devel_winrt" />
+  
   <project path="wmelite-rapaki-edition/vs2017_uwp" name="home/gitrepos/vs2015_uwp.git" remote="rapaki" revision="vs2017" />
   
 </manifest>
