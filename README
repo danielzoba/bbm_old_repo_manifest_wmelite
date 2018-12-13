@@ -18,6 +18,8 @@ master:
 
     windows_vs2017.xml         --> integrated Visual Studio 2017 workspace for english update release (krabat)
 
+    windows_vs2017_1607.xml    --> integrated Visual Studio 2017 workspace for english update release (krabat) using the newer store API
+
     xcode.xml                  --> integrated XCode workspace for english update release (krabat)
 
 amulets:
