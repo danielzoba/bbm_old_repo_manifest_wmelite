@@ -9,6 +9,10 @@ master:
     r_2018_winrt.xml           --> release branch for 2018 initial winrt release (krabat)
 
     emscripten.xml             --> development for the emscripten port (krabat)
+    
+    devel_android.xml          --> android development (krabat)
+    
+    devel_win10.xml            --> win10 development (krabat)
 
 2018_english:
 
