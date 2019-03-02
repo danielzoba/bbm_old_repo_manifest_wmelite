@@ -1,9 +1,5 @@
 master:
 
-    default.xml                --> obsolete default (krabat)
-
-    legacy_windows.xml         --> older windows project arrangement (krabat)
-
     r_2018_android_ios.xml     --> release branch for 2018 initial android/ios release
 
     r_2018_winrt.xml           --> release branch for 2018 initial winrt release (krabat)
@@ -33,3 +29,10 @@ amulets:
     windows_vs2017.xml         --> windows development (amulets)
 
     xcode.xml                  --> ios development (amulets)
+
+obsolete:
+
+    default.xml                --> obsolete default (krabat)
+
+    legacy_windows.xml         --> older windows project arrangement (krabat)
+
