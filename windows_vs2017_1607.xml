@@ -4,26 +4,26 @@
   <remote name="rapaki" fetch="ssh://rapaki.de/" />
   <default revision="master" remote="origin" />
 
-  <project path="dependencies/libecho" name="hcdaniel/wmelite_libecho.git" revision="refs/heads/r2018_03_02_w" />
+  <project path="dependencies/libecho" name="hcdaniel/wmelite_libecho.git" revision="refs/tags/r2018_03_02_w" />
 
-  <project path="dependencies/libeffects-android" name="hcdaniel/wmelite_libeffects.git" revision="refs/heads/r2018_03_02_w" />
+  <project path="dependencies/libeffects-android" name="hcdaniel/wmelite_libeffects.git" revision="refs/tags/r2018_03_02_w" />
 
-  <project path="dependencies/compiler" name="hcdaniel/wmelite_libcompiler.git" revision="refs/heads/r2018_03_02_w" />
+  <project path="dependencies/compiler" name="hcdaniel/wmelite_libcompiler.git" revision="refs/tags/r2018_03_02_w" />
 
-  <project path="dependencies/FreeImage3154" name="hcdaniel/wmelite_libfreeimage.git" revision="refs/heads/r2018_03_02_w" />
+  <project path="dependencies/FreeImage3154" name="hcdaniel/wmelite_libfreeimage.git" revision="refs/tags/r2018_03_02_w" />
 
-  <project path="dependencies/freetype-2.6" name="hcdaniel/wmelite_libfreetype.git" revision="refs/heads/r2018_03_02_w" />
+  <project path="dependencies/freetype-2.6" name="hcdaniel/wmelite_libfreetype.git" revision="refs/tags/r2018_03_02_w" />
 
-  <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl.git" revision="refs/heads/r2018_03_02_w" />
+  <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl.git" revision="refs/tags/r2018_03_02_w" />
   
-  <project path="dependencies/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="refs/heads/r2018_03_02_w" />
+  <project path="dependencies/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="refs/tags/r2018_03_02_w" />
   
-  <project path="dependencies/zlib-1.2.8" name="hcdaniel/wmelite_zlib.git" revision="refs/heads/r2018_03_02_w" />
+  <project path="dependencies/zlib-1.2.8" name="hcdaniel/wmelite_zlib.git" revision="refs/tags/r2018_03_02_w" />
   
-  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="refs/heads/r2018_03_02_w" />
+  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="refs/tags/r2018_03_02_w" />
   
-  <project path="wmelite-rapaki-edition/src/winrt" name="hcdaniel/wmelite_rapaki_winrt.git" revision="refs/heads/r2018_03_02_w" />
+  <project path="wmelite-rapaki-edition/src/winrt" name="hcdaniel/wmelite_rapaki_winrt.git" revision="refs/tags/r2018_03_02_w" />
   
-  <project path="wmelite-rapaki-edition/vs2017_uwp" name="home/gitrepos/vs2015_uwp.git" remote="rapaki" revision="refs/heads/r2018_03_02_w" />
+  <project path="wmelite-rapaki-edition/vs2017_uwp" name="home/gitrepos/vs2015_uwp.git" remote="rapaki" revision="refs/tags/r2018_03_02_w" />
   
 </manifest>
