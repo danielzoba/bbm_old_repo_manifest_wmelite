@@ -33,6 +33,10 @@ amulets:
     windows_vs2017.xml         --> windows development (amulets)
 
     xcode.xml                  --> ios development (amulets)
+    
+wmelite_development:
+
+	devel_android.xml          --> android development (wmelite_development)
 
 obsolete:
 
