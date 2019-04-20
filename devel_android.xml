@@ -12,6 +12,8 @@
 
   <project path="Krabat_app_ski/android-project/app/jni/libecho" name="hcdaniel/wmelite_libecho.git" revision="devel_android" />
 
+  <project path="Krabat_app_ski/android-project/app/jni/libdcscomp" name="hcdaniel/wmelite_libcompiler.git" revision="devel_android" />
+
   <project path="Krabat_app_ski/android-project/app/jni/libeffectsprivate" name="hcdaniel/wmelite_libeffects.git" revision="devel_android" />
 
   <project path="Krabat_app_ski/android-project/app/jni/libfreeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="devel_android" />
