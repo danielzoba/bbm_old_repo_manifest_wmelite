@@ -4,7 +4,7 @@
   <remote name="rapaki" fetch="ssh://rapaki.de/" />
   <default revision="master" remote="origin" />
 
-  <project path="Krabat_app_ski" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="master" />
+  <project path="Krabat_app_ski" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="wmelite_development" />
   
   <project path="Krabat_app_ski/android-project/app/jni/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="devel_android" />
 
