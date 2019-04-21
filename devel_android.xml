@@ -20,7 +20,11 @@
 
   <project path="Krabat_app_ski/android-project/app/jni/libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="devel_android" />
 
-  <project path="Krabat_app_ski/android-project/app/jni/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="devel_android" />
+  <project path="Krabat_app_ski/android-project/app/jni/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="shared_ogg_vorbis_deps" />
+  
+  <project path="Krabat_app_ski/android-project/app/jni/SDL_mixer/src/external/libogg-1.3.1" name="hcdaniel/wmelite_libogg.git" revision="import_sdl_mixer" />
+  
+  <project path="Krabat_app_ski/android-project/app/jni/SDL_mixer/src/external/libvorbisidec-1.2.1" name="hcdaniel/wmelite_libvorbis_tremor.git" revision="import_sdl_mixer" />
   
   <project path="Krabat_app_ski/android-project/app/jni/wmelite_rapaki" name="hcdaniel/wmelite_rapaki.git" revision="devel_android" />
   
