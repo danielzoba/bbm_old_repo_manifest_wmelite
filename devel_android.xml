@@ -6,6 +6,8 @@
 
   <project path="wmelite_data" name="hcdaniel/wmelite_development_demoproject.git" revision="master" />
   
+  <project path="wmelite_touch_demo" name="hcdaniel/wmelite_touch_demoproject.git" revision="master" />
+  
   <project path="wmelite_development" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="wmelite_development" />
   
   <project path="wmelite_development/android-project/app/jni/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="devel_android" />
