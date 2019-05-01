@@ -30,7 +30,11 @@
   
   <project path="wmelite_development/android-project/app/jni/libtheora" name="hcdaniel/wmelite_libtheora.git" revision="devel_android" />
   
-  <project path="wmelite_development/android-project/app/jni/wmelite_rapaki" name="hcdaniel/wmelite_rapaki.git" revision="devel_android" />
+  <project path="wmelite_development/android-project/app/jni/libtheoraplayer" name="hcdaniel/wmelite_theoraplayer.git" revision="devel_android" />
+  
+  <project path="wmelite_development/android-project/app/jni/libtheoraplayer/src/YUV/libyuv/" name="hcdaniel/wmelite_libyuv.git" revision="devel_android" />
+  
+  <project path="wmelite_development/android-project/app/jni/wmelite_rapaki" name="hcdaniel/wmelite_rapaki.git" revision="enable_video" />
   
   <project path="wmelite_development/android-project/app/src/main/" name="home/gitrepos/android.git" remote="rapaki" revision="wmelite_development" />
 
