@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="origin" fetch="https://bitbucket.org/" />
+  <remote name="rapaki" fetch="ssh://rapaki.de/" />
+  <default revision="master" remote="origin" />
+
+  <project path="Krabat_app_ski" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="refs/tags/r2018_03_02" />
+  
+  <project path="Krabat_app_ski/android-project/libraries/licensing" name="hcdaniel/play-licensing.git" revision="refs/tags/r2018_03_02" />
+
+  <project path="Krabat_app_ski/android-project/libraries/expansion" name="hcdaniel/play-apk-expansion.git" revision="refs/tags/r2018_03_02" />
+
+  <project path="Krabat_app_ski/android-project/app/jni/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="refs/tags/r2018_03_02" />
+
+  <project path="Krabat_app_ski/android-project/app/jni/libecho" name="hcdaniel/wmelite_libecho.git" revision="refs/tags/r2018_03_02" />
+
+  <project path="Krabat_app_ski/android-project/app/jni/libeffectsprivate" name="hcdaniel/wmelite_libeffects.git" revision="refs/tags/r2018_03_02" />
+
+  <project path="Krabat_app_ski/android-project/app/jni/libfreeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="refs/tags/r2018_03_02" />
+
+  <project path="Krabat_app_ski/android-project/app/jni/libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="refs/tags/r2018_03_02" />
+
+  <project path="Krabat_app_ski/android-project/app/jni/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="refs/tags/r2018_03_02" />
+  
+  <project path="Krabat_app_ski/android-project/app/jni/wmelite_rapaki" name="hcdaniel/wmelite_rapaki.git" revision="refs/tags/r2018_03_02" />
+  
+  <project path="Krabat_app_ski/android-project/app/src/main/" name="home/gitrepos/android.git" remote="rapaki" revision="fix_obb_npe" />
+  
+</manifest>
