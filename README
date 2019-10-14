@@ -6,6 +6,8 @@ master:
     
     devel_win10.xml            --> win10 development (krabat)
 
+    devel_win10_vs2019.xml     --> win10 development with VS2019 (krabat)
+
 initial:
 
     r_2018_android_ios.xml     --> release branch for 2018 initial android/ios release
