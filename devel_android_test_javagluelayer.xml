@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="origin" fetch="https://bitbucket.org/" />
+  <default revision="master" remote="origin" />
+
+  <project path="test_wmelite_javagluelayer/"         name="hcdaniel/wmelite_rapaki_android_test.git" revision="devel_android" />
+
+  <project path="test_wmelite_javagluelayer/src/org/" name="hcdaniel/wmelite_rapaki_android.git"      revision="devel_android" />
+
+</manifest>
+  
