@@ -26,4 +26,7 @@
   
   <project path="Krabat_app_ski/android-project/app/src/main/" name="home/gitrepos/android.git" remote="rapaki" revision="krabat_ski_2019_patch1_autumn" />
   
+  <project path="Krabat_app_ski/android-project/app/src/main/java/org" name="hcdaniel/wmelite_rapaki_android.git"  revision="devel_android" />
+  
+  
 </manifest>
