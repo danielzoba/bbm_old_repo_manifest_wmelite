@@ -8,6 +8,8 @@
 
   <project path="libeffectsprivate" name="hcdaniel/wmelite_libeffects.git" revision="devel_win32" />
 
+  <project path="zlib" name="hcdaniel/wmelite_zlib.git" revision="devel_win32" />
+
   <project path="libfreeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="devel_win32" />
 
   <project path="libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="devel_win32" />
