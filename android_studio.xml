@@ -4,7 +4,7 @@
   <remote name="rapaki" fetch="ssh://rapaki.de/" />
   <default revision="master" remote="origin" />
 
-  <project path="Krabat_app_ski" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="refs/tags/r2018_03_02" />
+  <project path="Krabat_app_ski" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="krabat_ski_2019_patch1_autumn" />
   
   <project path="Krabat_app_ski/android-project/libraries/licensing" name="hcdaniel/play-licensing.git" revision="refs/tags/r2018_03_02" />
 
