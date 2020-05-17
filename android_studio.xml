@@ -24,7 +24,7 @@
 
   <project path="Krabat_app_ski/android-project/app/jni/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="refs/tags/r2018_03_02" />
   
-  <project path="Krabat_app_ski/android-project/app/jni/wmelite_rapaki" name="hcdaniel/wmelite_rapaki.git" revision="refs/tags/r2019_patch1_autumn" />
+  <project path="Krabat_app_ski/android-project/app/jni/wmelite_rapaki" name="hcdaniel/wmelite_rapaki.git" revision="2020_patch1" />
   
   <project path="Krabat_app_ski/android-project/app/src/main/" name="home/gitrepos/android.git" remote="rapaki" revision="refs/tags/r2019_patch1_autumn" />
   
