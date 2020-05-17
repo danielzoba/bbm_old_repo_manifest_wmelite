@@ -37,6 +37,10 @@ initial:
     windows_vs2017_1607.xml           --> integrated Visual Studio 2017 workspace for english update release (krabat) using the newer store API
 
     xcode.xml                         --> integrated XCode workspace for english update release (krabat)
+    
+2020_patch1:
+
+    android_studio.xml                --> integrated Android Studio workspace 
 
 wmelite_development:
 
