@@ -12,6 +12,6 @@
 
   <project path="SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="devel_win32" />
   
-  <project path="wmelite" name="hcdaniel/wmelite_rapaki.git" revision="devel_win32" />
+  <project path="wmelite" name="hcdaniel/wmelite_rapaki.git" revision="devel_linux" />
     
 </manifest>
