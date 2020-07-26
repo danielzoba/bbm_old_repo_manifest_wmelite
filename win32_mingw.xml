@@ -14,7 +14,7 @@
 
   <project path="libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="devel_win32" />
 
-  <project path="SDL2" name="hcdaniel/wmelite_libsdl.git" revision="devel_win32" />
+  <project path="SDL2" name="hcdaniel/wmelite_libsdl.git" revision="refs/tags/release-2.0.5_d10" />
 
   <project path="SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="devel_win32" />
   
