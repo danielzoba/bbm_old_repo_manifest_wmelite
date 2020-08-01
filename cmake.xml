@@ -5,7 +5,7 @@
   <default revision="master" remote="origin" />
 
   <!-- toplevel project -->
-  <project path="." name="hcdaniel/wmelite_rapaki.git" revision="devel_win32" />
+  <project path="." name="hcdaniel/wmelite_rapaki.git" revision="devel_cmake" />
     
   <!-- library dependencies -->
   <project path="lib/echo" name="hcdaniel/wmelite_libecho.git" revision="devel_cmake" />
