@@ -14,7 +14,7 @@
 
   <project path="lib/zlib" name="hcdaniel/wmelite_zlib.git" revision="devel_cmake" />
 
-  <project path="lib/freeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="devel_win32" />
+  <project path="lib/freeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="devel_cmake" />
 
   <project path="lib/freetype" name="hcdaniel/wmelite_libfreetype.git" revision="devel_win32" />
 
