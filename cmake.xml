@@ -12,7 +12,7 @@
 
   <project path="lib/effects" name="hcdaniel/wmelite_libeffects.git" revision="devel_cmake" />
 
-  <project path="lib/zlib" name="hcdaniel/wmelite_zlib.git" revision="refs/tags/v1.2.11" />
+  <project path="lib/zlib" name="hcdaniel/wmelite_zlib.git" revision="devel_cmake" />
 
   <project path="lib/freeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="devel_win32" />
 
