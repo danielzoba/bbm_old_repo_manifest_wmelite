@@ -10,7 +10,7 @@
   <!-- library dependencies -->
   <project path="lib/echo" name="hcdaniel/wmelite_libecho.git" revision="devel_cmake" />
 
-  <project path="lib/effects" name="hcdaniel/wmelite_libeffects.git" revision="devel_win32" />
+  <project path="lib/effects" name="hcdaniel/wmelite_libeffects.git" revision="devel_cmake" />
 
   <project path="lib/zlib" name="hcdaniel/wmelite_zlib.git" revision="devel_win32" />
 
