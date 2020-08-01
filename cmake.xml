@@ -26,6 +26,6 @@
   <project path="manifests" name="hcdaniel/repo_manifest_wmelite.git" revision="wmelite_development" />
   
   <!-- jenkins pipeline scripts -->
-  <project path="pipelinescripts" name="home/gitrepos/jenkinsscripts.git" remote="rapaki" revision="jenkins_cmake" 
+  <project path="pipelinescripts" name="home/gitrepos/jenkinsscripts.git" remote="rapaki" revision="jenkins_cmake" /> 
   
 </manifest>
