@@ -4,6 +4,10 @@
   <remote name="rapaki" fetch="ssh://rapaki.de/" />
   <default revision="master" remote="origin" />
 
+  <!-- toplevel project -->
+  <project path="." name="hcdaniel/wmelite_rapaki.git" revision="devel_win32" />
+    
+  <!-- library dependencies -->
   <project path="lib/echo" name="hcdaniel/wmelite_libecho.git" revision="devel_cmake" />
 
   <project path="lib/effects" name="hcdaniel/wmelite_libeffects.git" revision="devel_win32" />
@@ -18,6 +22,10 @@
 
   <project path="lib/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="devel_win32" />
   
-  <project path="." name="hcdaniel/wmelite_rapaki.git" revision="devel_win32" />
-    
+  <!-- manifest store itself -->
+  <project path="manifests" name="hcdaniel/repo_manifest_wmelite.git" revision="wmelite_development" />
+  
+  <!-- jenkins pipeline scripts -->
+  <project path="pipelinescripts" name="home/gitrepos/jenkinsscripts.git" remote="rapaki" revision="jenkins_cmake" 
+  
 </manifest>
