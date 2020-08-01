@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="origin" fetch="https://bitbucket.org/" />
+  <remote name="rapaki" fetch="ssh://rapaki.de/" />
+  <default revision="master" remote="origin" />
+
+  <project path="lib/echo" name="hcdaniel/wmelite_libecho.git" revision="devel_cmake" />
+
+  <project path="lib/effects" name="hcdaniel/wmelite_libeffects.git" revision="devel_win32" />
+
+  <project path="lib/zlib" name="hcdaniel/wmelite_zlib.git" revision="devel_win32" />
+
+  <project path="lib/freeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="devel_win32" />
+
+  <project path="lib/freetype" name="hcdaniel/wmelite_libfreetype.git" revision="devel_win32" />
+
+  <project path="lib/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="refs/tags/release-2.0.5_d10" />
+
+  <project path="lib/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="devel_win32" />
+  
+  <project path="." name="hcdaniel/wmelite_rapaki.git" revision="devel_win32" />
+    
+</manifest>
