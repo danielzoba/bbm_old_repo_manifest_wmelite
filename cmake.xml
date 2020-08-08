@@ -18,7 +18,7 @@
 
   <project path="lib/freetype" name="hcdaniel/wmelite_libfreetype.git" revision="devel_cmake" />
 
-  <project path="lib/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="refs/tags/release-2.0.5_d10" />
+  <project path="lib/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="devel_cmake" />
 
   <project path="lib/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="devel_cmake" />
   
