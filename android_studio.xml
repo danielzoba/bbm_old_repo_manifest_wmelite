@@ -4,7 +4,7 @@
   <remote name="rapaki" fetch="ssh://rapaki.de/" />
   <default revision="master" remote="origin" />
 
-  <project path="manifests" name="hcdaniel/repo_manifest_wmelite.git" revision="2020_patch1" />
+  <project path="manifests" name="hcdaniel/repo_manifest_wmelite.git" revision="2020_patch2_inapp" />
   
   <project path="Krabat_app_ski" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="refs/tags/r2019_patch1_autumn" />
   
