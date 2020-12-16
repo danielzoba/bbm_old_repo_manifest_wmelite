@@ -26,7 +26,7 @@
   
   <project path="Krabat_app_ski/android-project/app/jni/wmelite_rapaki" name="hcdaniel/wmelite_rapaki.git" revision="2020_patch1" />
   
-  <project path="Krabat_app_ski/android-project/app/src/main/" name="home/gitrepos/android.git" remote="rapaki" revision="refs/tags/r2019_patch1_autumn" />
+  <project path="Krabat_app_ski/android-project/app/src/main/" name="home/gitrepos/android.git" remote="rapaki" revision="krabat_ski_2021_patch1_android_techupdates" />
   
   <project path="Krabat_app_ski/android-project/app/src/main/java/org" name="hcdaniel/wmelite_rapaki_android.git"  revision="krabat_ski_2021_patch1_android_techupdates" />
   
