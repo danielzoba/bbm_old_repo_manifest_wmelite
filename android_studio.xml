@@ -4,9 +4,9 @@
   <remote name="rapaki" fetch="ssh://rapaki.de/" />
   <default revision="master" remote="origin" />
 
-  <project path="manifests" name="hcdaniel/repo_manifest_wmelite.git" revision="2020_patch2_inapp" />
+  <project path="manifests" name="hcdaniel/repo_manifest_wmelite.git" revision="2021_patch1_android_techupdates" />
   
-  <project path="Krabat_app_ski" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="krabat_ski_2020_patch2_inapp" />
+  <project path="Krabat_app_ski" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="krabat_ski_2021_patch1_android_techupdates" />
   
   <project path="Krabat_app_ski/android-project/libraries/licensing" name="hcdaniel/play-licensing.git" revision="refs/tags/r2018_03_02" />
 
@@ -28,7 +28,7 @@
   
   <project path="Krabat_app_ski/android-project/app/src/main/" name="home/gitrepos/android.git" remote="rapaki" revision="refs/tags/r2019_patch1_autumn" />
   
-  <project path="Krabat_app_ski/android-project/app/src/main/java/org" name="hcdaniel/wmelite_rapaki_android.git"  revision="krabat_ski_2020_patch1" />
+  <project path="Krabat_app_ski/android-project/app/src/main/java/org" name="hcdaniel/wmelite_rapaki_android.git"  revision="krabat_ski_2021_patch1_android_techupdates" />
   
   
 </manifest>
