@@ -20,7 +20,7 @@
   
   <project path="dependencies/zlib-1.2.8" name="hcdaniel/wmelite_zlib.git" revision="refs/tags/r2018_03_02_w" />
   
-  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="2021_patch1_android_techupdates" />
+  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="2021_patch1_winrt_techupdates" />
   
   <project path="wmelite-rapaki-edition/src/winrt" name="hcdaniel/wmelite_rapaki_winrt.git" revision="refs/tags/r2018_03_02_w" />
   
