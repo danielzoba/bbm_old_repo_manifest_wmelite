@@ -16,8 +16,8 @@
   
   <project path="dependencies/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="2019_patch1_autumn" />
   
-  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="2019_patch1_autumn" />
+  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="2021_patch1_android_techupdates" />
   
-  <project path="wmelite-rapaki-edition/xcode-ios-rapaki-game-ski" name="home/gitrepos/ios.git" remote="rapaki" revision="2020_patch2_inapp" />
+  <project path="wmelite-rapaki-edition/xcode-ios-rapaki-game-ski" name="home/gitrepos/ios.git" remote="rapaki" revision="krabat_ski_2021_patch1_ios_techupdates" />
     
 </manifest>
